@@ -1147,3 +1147,43 @@ footer {
   .contact-methods { flex-direction: column; align-items: stretch; }
   .contact-card { min-width: 0; }
 }
+
+
+/* Accessible hidden text (SEO-friendly H1 qualifier) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Corporate workshop photo strip */
+.workshop-gallery { margin-bottom: 72px; }
+.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.workshop-grid figure { margin: 0; }
+.workshop-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  display: block;
+}
+.workshop-grid figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-sub);
+}
+@media (max-width: 768px) {
+  .workshop-grid { grid-template-columns: 1fr; }
+}
